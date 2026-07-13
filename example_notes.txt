@@ -1,0 +1,14 @@
+Workshop-Notizen (fiktives Beispiel, keine echten Kundendaten)
+Projekt: Prozessoptimierung Bauleitung, Kickoff-Workshop
+
+- Julia meinte, die aktuelle Angebotsvorlage fuer das Nachtragsmanagement
+  ist zu unuebersichtlich, sollte bis naechste Woche ueberarbeitet werden.
+- Wir muessen unbedingt Feedback von der Bauleitung zum neuen Ablaufplan
+  einholen, am besten noch vor dem naechsten Jour Fixe, ist aber nicht klar
+  wer das uebernimmt.
+- Franz schickt den Entwurf der Prozesslandkarte bis Freitag an das
+  Kundenteam.
+- Ergebnisse aus dem Lean-Workshop sollten irgendwann noch im internen
+  Wiki dokumentiert werden, hat aber keine hohe Prioritaet.
+- Diskussion ueber Ressourcenengpaesse im dritten Quartal, noch keine
+  konkrete Massnahme beschlossen.
